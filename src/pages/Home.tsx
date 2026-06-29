@@ -6,11 +6,13 @@ import stampImg from '../assets/stamp.jpg'
 const df = { fontFamily: "'Cormorant Garamond', Georgia, serif" }
 const uf = { fontFamily: "'Noto Nastaliq Urdu', serif" }
 
+const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1]
+
 const fadeUp = {
   hidden: { opacity: 0, y: 44 },
   visible: (d = 0) => ({
     opacity: 1, y: 0,
-    transition: { duration: 1, delay: d, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 1, delay: d, ease: EASE },
   }),
 }
 
@@ -35,7 +37,7 @@ function AnimatedHeadline({ lines }: { lines: { text: string; italic?: boolean }
                       transition: {
                         duration: 0.9,
                         delay: li * 0.12 + si * 0.06 + wi * 0.06,
-                        ease: [0.16, 1, 0.3, 1],
+                        ease: EASE,
                       },
                     },
                   }}
