@@ -1,5 +1,4 @@
 import { useRef } from 'react'
-import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import rugImg from '../assets/rug.png'
 import stampImg from '../assets/stamp.jpg'
@@ -146,18 +145,12 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 1, ease: [0.16, 1, 0.3, 1] }}
             className="mt-10 flex flex-col sm:flex-row gap-4"
           >
-            <Link
-              to="/about"
-              className="inline-block px-7 py-3.5 bg-crimson text-paper text-xs tracking-[0.2em] uppercase hover:opacity-80 transition-opacity"
-            >
+            <button className="px-7 py-3.5 bg-crimson text-paper text-xs tracking-[0.2em] uppercase hover:opacity-80 transition-opacity">
               Our Story
-            </Link>
-            <Link
-              to="/team"
-              className="inline-block px-7 py-3.5 border border-rule text-ink text-xs tracking-[0.2em] uppercase hover:border-crimson hover:text-crimson transition-colors"
-            >
+            </button>
+            <button className="px-7 py-3.5 border border-rule text-ink text-xs tracking-[0.2em] uppercase hover:border-crimson hover:text-crimson transition-colors">
               The Team
-            </Link>
+            </button>
           </motion.div>
 
           {/* Stamp */}
