@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-urdu: 'Noto Nastaliq Urdu', serif;
+  --color-paper: #f0e4ce;
+  --color-ink: #1a1410;
+  --color-crimson: #8B1C1C;
+  --color-navy: #1B2140;
+  --color-gold: #B8902E;
+  --color-muted: #8a7060;
+  --color-rule: #d4bfa0;
+}
+
+body {
+  background-color: #f0e4ce;
+  color: #1a1410;
+  font-family: Georgia, 'Times New Roman', serif;
+  -webkit-font-smoothing: antialiased;
+}
